@@ -12,7 +12,8 @@ celyth <img width="3736" height="5789" alt="Untitled4177_20261125052651" src="ht
 <img width="3230" height="5742" alt="Untitled4213 (1)" src="https://github.com/user-attachments/assets/6f75181b-9367-4ef8-998b-b05b7f3af4ed" />
 <img width="2271" height="4825" alt="Untitled4169_20261117182608" src="https://github.com/user-attachments/assets/d23f63d2-7949-4f78-9d11-bc06c1ad2037" />
 <img width="3292" height="3498" alt="Untitled4165_20261111035300" src="https://github.com/user-attachments/assets/f47c1f40-0feb-42ae-baf1-746dc68e9da1" />
-delta preview <img width="4743" height="3437" alt="Untitled4223 (1)" src="https://github.com/user-attachments/assets/6580bdc0-7d05-4e17-916f-8109685e1f6c" />
+delta preview <img width="2053" height="4123" alt="Untitled4228_20261220232024" src="https://github.com/user-attachments/assets/7e03d583-5f47-4b07-8318-2baf8e2abd0b" />
+<img width="4743" height="3437" alt="Untitled4223 (1)" src="https://github.com/user-attachments/assets/6580bdc0-7d05-4e17-916f-8109685e1f6c" />
 <img width="2093" height="3776" alt="Untitled4201 (1)" src="https://github.com/user-attachments/assets/2e0c1af1-992c-43b8-9a69-e0b6f5299937" />
 <img width="2880" height="2800" alt="Untitled4215_20261214193855" src="https://github.com/user-attachments/assets/ba453d35-5b89-4b7b-8975-e41d229c7e95" />
 <img width="1920" height="3597" alt="Untitled4207_20261211193619" src="https://github.com/user-attachments/assets/8f34fc16-3b9a-438e-bb1e-dd27f581c316" />
