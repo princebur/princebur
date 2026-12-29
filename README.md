@@ -5,7 +5,7 @@
 </p>
 
 rex & eryne & oris <img width="2721" height="3471" alt="Image" src="https://github.com/user-attachments/assets/65bdd069-4bed-4031-86d3-b801de36b963" />
-<img width="1962" height="4261" alt="Untitled4248" src="https://github.com/user-attachments/assets/bf7bedff-08f6-4ef4-b6bf-6adbeb48ccab" />
+<img width="1962" height="4261" alt="Untitled4248_20261229033052" src="https://github.com/user-attachments/assets/66da5ff2-467b-47f2-9633-7a68ea210785" />
 <img width="6776" height="3768" alt="Untitled4184_0002-29-00_20261128115805" src="https://github.com/user-attachments/assets/9e2ad4cf-2af5-41c1-9f53-5ded0e98761c" />
 azure <img width="5334" height="3745" alt="Untitled4182" src="https://github.com/user-attachments/assets/e43d3be4-3eba-44f9-9ad9-0792e9369051" />
 <img width="3411" height="5333" alt="Untitled4188" src="https://github.com/user-attachments/assets/cd152666-eebf-4218-90b8-abc92e34ffa2" />
